@@ -1,0 +1,35 @@
+{
+  "valid": false,
+  "events_processed": 4,
+  "first_error": {
+    "type": "SabbathViolation",
+    "seq": 4
+  },
+  "all_errors": [
+    {
+      "type": "SabbathViolation",
+      "seq": 4
+    }
+  ],
+  "mode_segments": [
+    {
+      "start": 1,
+      "end": 3,
+      "mode": "Normal"
+    },
+    {
+      "start": 4,
+      "end": 4,
+      "mode": "Sabbath"
+    }
+  ],
+  "violations": [
+    {
+      "type": "SabbathViolation",
+      "seq": 4
+    }
+  ],
+  "chain_head": "sha256:7936ebdc81daa361617d19a7ca4d132ef588d9a5f78ff247530ed2658306318f",
+  "checkpoints": [],
+  "metadata": {}
+}

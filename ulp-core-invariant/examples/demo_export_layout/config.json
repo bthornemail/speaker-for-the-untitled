@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "portal_id": "demo_portal",
+  "chorus_cycle_minutes": 60,
+  "sabbath": {
+    "enabled": true,
+    "trigger": "every_7th_cycle"
+  },
+  "perceptron": {
+    "enabled": true,
+    "threshold": 0.5
+  }
+}

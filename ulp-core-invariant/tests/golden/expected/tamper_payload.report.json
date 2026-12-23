@@ -1,0 +1,25 @@
+{
+  "valid": false,
+  "events_processed": 2,
+  "first_error": {
+    "type": "HashMismatch",
+    "seq": 2
+  },
+  "all_errors": [
+    {
+      "type": "HashMismatch",
+      "seq": 2
+    }
+  ],
+  "mode_segments": [
+    {
+      "start": 1,
+      "end": 2,
+      "mode": "Normal"
+    }
+  ],
+  "violations": [],
+  "chain_head": "sha256:98fb7586f7da3e20614560ed87ce288b79136aab55647a0e6bcd22cde72ec244",
+  "checkpoints": [],
+  "metadata": {}
+}

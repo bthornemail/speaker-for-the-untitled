@@ -1,0 +1,32 @@
+{
+  "valid": true,
+  "events_processed": 4,
+  "first_error": null,
+  "all_errors": [],
+  "mode_segments": [
+    {
+      "start": 1,
+      "end": 4,
+      "mode": "Normal"
+    }
+  ],
+  "violations": [],
+  "chain_head": "sha256:b60977053541dd1684b5333f793bf292433cf942e9ed8ceec4a16925e956f8d9",
+  "checkpoints": [
+    {
+      "sequence": 2,
+      "state_hash": "sha256:a1fe98a6abccb66e0a69bf871d7a47b123574130d4976654e2ebcb7f4a396ac8",
+      "event_count": 2,
+      "mode": "Normal",
+      "errors": false
+    },
+    {
+      "sequence": 4,
+      "state_hash": "sha256:5507d4d4b89ec85566937ba28d84efb65e28158c635ffdd225d0aa09474ac910",
+      "event_count": 4,
+      "mode": "Normal",
+      "errors": false
+    }
+  ],
+  "metadata": {}
+}

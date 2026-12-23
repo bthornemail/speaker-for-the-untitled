@@ -1,0 +1,27 @@
+{
+  "valid": true,
+  "events_processed": 5,
+  "first_error": null,
+  "all_errors": [],
+  "mode_segments": [
+    {
+      "start": 1,
+      "end": 3,
+      "mode": "Normal"
+    },
+    {
+      "start": 4,
+      "end": 4,
+      "mode": "Sabbath"
+    },
+    {
+      "start": 5,
+      "end": 5,
+      "mode": "Normal"
+    }
+  ],
+  "violations": [],
+  "chain_head": "sha256:51e79356b60809c27c6c88cd72fd3a623f0e0785afb2667e5783a1a545bde8e4",
+  "checkpoints": [],
+  "metadata": {}
+}

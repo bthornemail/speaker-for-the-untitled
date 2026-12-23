@@ -1,0 +1,92 @@
+cabal-version:      3.8
+name:               ulp-core-invariant
+version:            0.1.0.0
+license:            MIT
+license-file:       LICENSE
+author:             Brian Thorne
+maintainer:         brian@universal-life-protocol.com
+synopsis:           Deterministic ceremonial runtime kernel
+category:           Systems
+build-type:         Simple
+extra-doc-files:    CHANGELOG.md
+
+library
+  hs-source-dirs:   src
+  exposed-modules:
+      ULP.Core.Types
+      ULP.Core.Hash
+      ULP.Core.Canonical
+      ULP.Core.Event
+      ULP.Core.Reducer
+      ULP.Core.Verify
+      ULP.Core.Checkpoint
+      ULP.Core.Contract.Perceptron
+      ULP.Core.Contract.Sabbath
+      ULP.IO.TraceFile
+      ULP.IO.Locking
+      ULP.IO.Export
+  build-depends:
+      base >=4.17 && <4.20,
+      bytestring,
+      text,
+      time,
+      aeson,
+      aeson-pretty,
+      cryptonite,
+      memory,
+      base64-bytestring,
+      base16-bytestring,
+      directory,
+      filepath,
+      filelock,
+      containers,
+      tar,
+      zlib
+  default-language: Haskell2010
+  ghc-options:      -Wall -Wcompat -Wincomplete-record-updates -Wincomplete-uni-patterns -Wredundant-constraints -O2
+
+executable ulp-core
+  main-is:          app/ulp-core.hs
+  hs-source-dirs:   app
+  build-depends:
+      base,
+      ulp-core-invariant,
+      optparse-applicative,
+      bytestring,
+      text,
+      aeson,
+      aeson-pretty,
+      directory,
+      filepath,
+      containers
+  default-language: Haskell2010
+  ghc-options:      -Wall -O2 -threaded
+
+test-suite ulp-core-tests
+  type:             exitcode-stdio-1.0
+  main-is:          Spec.hs
+  hs-source-dirs:   tests
+  other-modules:
+      Unit.HashSpec
+      Unit.EventSpec
+      Unit.ReducerSpec
+      Unit.VerifySpec
+      Unit.SabbathSpec
+      GoldenSpec
+      ExportSpec
+  build-depends:
+      base,
+      ulp-core-invariant,
+      hspec,
+      QuickCheck,
+      bytestring,
+      text,
+      time,
+      aeson,
+      directory,
+      filepath,
+      containers
+  build-tool-depends:
+      hspec-discover:hspec-discover
+  default-language: Haskell2010
+  ghc-options:      -Wall -threaded
